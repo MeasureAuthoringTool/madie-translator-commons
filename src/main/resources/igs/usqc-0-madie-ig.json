@@ -61,6 +61,11 @@
       "uri": "http://hl7.org/fhir/us/cql/ImplementationGuide/hl7.fhir.us.cql",
       "packageId": "hl7.fhir.us.cql",
       "version": "2.0.0"
+    },
+    {
+      "uri": "http://ecqi.healthit.gov/fhir/qmd/ImplementationGuide/cms.fhir.qmd",
+      "packageId": "cms.fhir.qmd",
+      "version": "0.8.0-cibuild"
     }
   ]
 }
